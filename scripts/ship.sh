@@ -7,5 +7,5 @@ if [ "$(git branch --show-current)" = "main" ]; then
 fi
 
 git push -u origin HEAD                 # upload the branch
-gh pr create --fill --base main         # open a PR, no reviewers
-gh pr merge --auto --squash             # merge once checks pass
+gh pr create --fill-verbose --base main   # includes your commit descriptions
+gh pr merge --auto --merge              # merge once checks pass, keeping your commits
